@@ -1,1 +1,0 @@
-sudo lxc-start -n ubuntujammy -P $PWD
