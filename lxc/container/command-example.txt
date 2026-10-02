@@ -1,0 +1,8 @@
+#create container (use interactive)
+sudo lxc-create -n my-container -t download
+
+#create container (not interactive) (privileged)
+sudo lxc-create -n my-container -t download -- -d debian -r bookworm -a amd64
+
+#crete container (unpriviileged)
+lxc-create -n debian12 -t download -- -d debian -r bookworm -a amd64
