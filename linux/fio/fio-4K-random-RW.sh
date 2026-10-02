@@ -1,0 +1,11 @@
+fio --name=rand-test \
+    --filename=fiotest-4Krandom.tmp \
+    --ioengine=libaio \
+    --direct=1 \
+    --rw=randrw \
+    --bs=4k \
+    --iodepth=32 \
+    --size=512M \
+    --numjobs=1 \
+    --runtime=15 \
+    --group_reporting

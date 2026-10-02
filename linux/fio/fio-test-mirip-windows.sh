@@ -1,0 +1,11 @@
+fio --name=cdm-seq-read \
+    --filename=fiotest.tmp \
+    --ioengine=libaio \
+    --direct=1 \
+    --rw=read \
+    --bs=1M \
+    --iodepth=8 \
+    --size=1G \
+    --numjobs=1 \
+    --runtime=10 \
+    --group_reporting
