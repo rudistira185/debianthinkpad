@@ -1,0 +1,214 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="4tb7CNm1K9igh0kVvCZy">
+    <mxGraphModel dx="911" dy="637" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=light-dark(#FFFFFF,#FFFF66);align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontColor=light-dark(#000000,#000000);fontSize=16;" value="KANTOR1" vertex="1">
+          <mxGeometry height="50" width="120" x="40" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="created: 09/10/2026" vertex="1">
+          <mxGeometry height="30" width="60" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-3" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;fontStyle=1" value="core-kantor-jakarta&lt;div&gt;lo 172.20.10.1/32&lt;/div&gt;" vertex="1">
+          <mxGeometry height="53" width="78" x="474.34000000000003" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-4" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_cloud.svg;fontStyle=1" value="isp1&lt;div&gt;10.10.10.1/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="79.37" x="325.29" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-5" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_cloud.svg;fontStyle=1" value="isp1-failover&lt;div&gt;10.80.80.1/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="79.37" x="630" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-6" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.12;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;" target="GX7ntLeaB3H0GA2Q_KL3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-8" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth1&lt;div&gt;10.10.10.100&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.444" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-7" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.88;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;fontStyle=1" target="GX7ntLeaB3H0GA2Q_KL3-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="609.36617322016" y="145.9719467014893" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-9" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth2&lt;div&gt;10.80.80.100&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4699" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-10" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1;points=[[0,0.5,0,0,0],[0,0.98,0,0,0],[0.16,0.23,0,0,0],[0.5,0,0,0,0],[0.5,0.98,0,0,0],[0.74,0.97,0,0,0],[0.79,0,0,0,0],[0.87,0.74,0,0,0],[0.98,0.5,0,0,0],[1,0,0,0,0]];" value="sw-managed1&lt;div&gt;(mikrotik)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="325.34000000000003" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-11" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontStyle=0;endArrow=none;endFill=0;strokeWidth=1.5;" target="GX7ntLeaB3H0GA2Q_KL3-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-12" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth5&lt;div&gt;vlan trunking&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6316" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-13" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth1" vertex="1">
+          <mxGeometry relative="1" x="0.8147" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-33" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;fontStyle=1;fontSize=12;" value="&lt;ul&gt;&lt;li&gt;vlan10 = 192.168.10.0/24, eth2, r-management (10M/10M)&lt;/li&gt;&lt;li&gt;vlan20 = 192.168.20.0/24. eth3, r-finance&lt;/li&gt;&lt;li&gt;vlan39 = 192.168.30.0/24, eth4, r-marketing&lt;/li&gt;&lt;li&gt;vlan40 = 192.168.40.0/24, eth5, r-hr&lt;/li&gt;&lt;li&gt;vlan50 = 192.168.50.0/24, eth6, r-it&lt;/li&gt;&lt;li&gt;vlan60 = 192.168.60.0/24, eth7, r-guest (use VRF)&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="120" width="404.66" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-36" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1" value="sw-management&lt;div&gt;vlan10&lt;/div&gt;&lt;div&gt;192.168.10.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="90.00000000000003" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-37" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.98;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;" target="GX7ntLeaB3H0GA2Q_KL3-36">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="459" />
+              <mxPoint x="280" y="510" />
+              <mxPoint x="130" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-38" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth0" vertex="1">
+          <mxGeometry relative="1" x="0.849" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-39" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth2&lt;div&gt;pvid10&lt;/div&gt;&lt;div&gt;pcq-10M&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.7592" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-40" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1" value="sw-finance&lt;div&gt;vlan20&lt;/div&gt;&lt;div&gt;192.168.20.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="280" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-41" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.98;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;" target="GX7ntLeaB3H0GA2Q_KL3-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-42" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth3&lt;div&gt;pvid20&lt;/div&gt;&lt;div&gt;cake 10M&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.304" y="-5" as="geometry">
+            <mxPoint x="9" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-43" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth0" vertex="1">
+          <mxGeometry relative="1" x="0.6774" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-44" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1" value="sw-marketing&lt;div&gt;vlan30&lt;/div&gt;&lt;div&gt;192.168.30.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="600" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-45" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.87;exitY=0.74;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.5;endArrow=none;endFill=0;" target="GX7ntLeaB3H0GA2Q_KL3-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-46" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth4&lt;div&gt;pvid30&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6693" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-47" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth0" vertex="1">
+          <mxGeometry relative="1" x="0.7663" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-48" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1" value="sw-hr&lt;div&gt;vlan40&lt;/div&gt;&lt;div&gt;192.168.40.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="610" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-49" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.5;endArrow=none;endFill=0;" target="GX7ntLeaB3H0GA2Q_KL3-48">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="406" y="380" />
+              <mxPoint x="610" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-50" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth5&lt;div&gt;pvid40&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.8867" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-51" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth0" vertex="1">
+          <mxGeometry relative="1" x="0.7651" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-52" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1" value="sw-it&lt;div&gt;vlan50&lt;/div&gt;&lt;div&gt;192.168.50.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="59.60000000000002" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-53" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.16;exitY=0.23;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.98;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;" target="GX7ntLeaB3H0GA2Q_KL3-52">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="338" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-54" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth6&lt;div&gt;pvid50&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4161" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-55" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth0" vertex="1">
+          <mxGeometry relative="1" x="0.7644" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-56" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;fontStyle=1" value="sw-guest&lt;div&gt;vlan60&lt;/div&gt;&lt;div&gt;192.168.60.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80.8" x="474.34000000000003" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-57" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.74;exitY=0.97;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.16;entryY=0.23;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;" target="GX7ntLeaB3H0GA2Q_KL3-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-58" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth7&lt;div&gt;pvid60&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2474" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-59" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth0" vertex="1">
+          <mxGeometry relative="1" x="0.6206" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fillColor=light-dark(#FFFFFF,#FFB366);fontColor=light-dark(#000000,#000000);" value="ssh port 10100&lt;div&gt;winbox port 18100&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="189.99999999999997" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-61" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-60" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.008;entryY=0.321;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=blockThin;endFill=1;" target="GX7ntLeaB3H0GA2Q_KL3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-63" edge="1" parent="1" source="GX7ntLeaB3H0GA2Q_KL3-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.12;exitY=0.9;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.79;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=light-dark(#000000,#FF6666);" target="GX7ntLeaB3H0GA2Q_KL3-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="288" />
+              <mxPoint x="390" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-64" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="remote&lt;div&gt;cable&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1832" y="-1" as="geometry">
+            <mxPoint y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-65" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;rotation=0;" value="eth12&lt;div&gt;10.15.15.2/30&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.5482" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GX7ntLeaB3H0GA2Q_KL3-67" connectable="0" parent="GX7ntLeaB3H0GA2Q_KL3-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1" value="eth12&lt;div&gt;10.15.15.1/30&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6527" as="geometry">
+            <mxPoint x="-35" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z4PF0Vw1HscpxKZ6BsR7-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fillColor=light-dark(#FFFFFF,#FFB366);fontColor=light-dark(#000000,#000000);fontSize=8;" value="ssh port 10200&lt;div&gt;winbox port 18200&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="90" x="170.8" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="Z4PF0Vw1HscpxKZ6BsR7-2" edge="1" parent="1" source="Z4PF0Vw1HscpxKZ6BsR7-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="GX7ntLeaB3H0GA2Q_KL3-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="261" y="420" />
+              <mxPoint x="293" y="420" />
+              <mxPoint x="293" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
